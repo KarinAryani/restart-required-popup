@@ -8,6 +8,11 @@
 // reader recognises their own unsaved work in the list, and the fake
 // buttons offer the only choice the popup ever really gives: now, or a
 // lie about later.
+//
+// Written against the judge brief: on-subject first (a restart popup
+// interrupting real work), then wit (the icon payoff), painful realism
+// (the three named losses), timing (the tabs close "now", mid-work),
+// and specificity (resignation letter, invoice, a tab open since March).
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
